@@ -1,0 +1,25 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2 class="mb-4">Transaction History</h2>
+<table class="table table-bordered table-hover">
+  <thead class="table-dark">
+    <tr>
+      <th>Type</th><th>Party</th><th>Currency</th><th>Quantity</th>
+      <th>Rate</th><th>Amount</th><th>Date</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for txn in transactions %}
+    <tr>
+      <td>{{ txn[0] }}</td>
+      <td>{{ txn[1] }}</td>
+      <td>{{ txn[2] }}</td>
+      <td>{{ txn[3] }}</td>
+      <td>{{ txn[4] }}</td>
+      <td>{{ txn[5] }}</td>
+      <td>{{ txn[6] }}</td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% endblock %}

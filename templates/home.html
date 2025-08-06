@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+<h2 class="mb-4">Welcome to Currency Exchange Dashboard</h2>
+<div class="row">
+    {% for name, route in [('Purchase', 'purchase'), ('Sale', 'sale'), ('Stock', 'stock'), ('Transactions', 'transactions')] %}
+    <div class="col-md-3">
+        <div class="card text-white bg-secondary mb-3">
+            <div class="card-body">
+                <h5 class="card-title">{{ name }}</h5>
+                <a href="/{{ route }}" class="btn btn-light btn-sm">Go to {{ name }}</a>
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+{% endblock %}

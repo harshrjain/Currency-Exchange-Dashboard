@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block content %}
+<h3 class="mb-4">Available Stock</h3>
+<table class="table table-bordered table-striped">
+    <thead class="table-dark">
+        <tr>
+            <th>Currency</th>
+            <th>Total Quantity</th>
+            <th>Average Rate</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for row in stock %}
+        <tr>
+            <td>{{ row.currency }}</td>
+            <td>{{ row.total_qty }}</td>
+            <td>{{ row.avg_rate }}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}

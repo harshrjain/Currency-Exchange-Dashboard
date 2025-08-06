@@ -1,0 +1,23 @@
+1.	Purchase
+Vendor name(forex name)
+currency
+Quantity
+Rate
+Amount
+
+2.	Sale
+Name
+Ph no
+Address
+Currency
+Rate
+Qty
+Amount
+Debitar or creditor
+Comment
+
+3.	Available Stock
+Sale remove from stock
+Purchase add to stock
+	Average pricing for stock
+	Misc Expenses
